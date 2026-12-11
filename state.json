@@ -1,6 +1,7 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "alerted": {
-    "SOXL": true
+    "SOXL": true,
+    "SOXS": true
   }
 }
